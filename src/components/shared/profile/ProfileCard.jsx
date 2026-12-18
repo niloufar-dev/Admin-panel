@@ -39,7 +39,7 @@ export default function ProfileCard() {
   const [open, setOpen] = useState(false);
 
   return (
-    <div className="fixed bottom-6 right-6 z-[70]">
+    <div className="fixed bottom-11 right-6 z-[70]">
       <motion.button
         layout
         onClick={() => setOpen(!open)}
