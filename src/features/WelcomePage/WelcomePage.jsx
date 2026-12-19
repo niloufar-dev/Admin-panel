@@ -111,7 +111,7 @@ function GeometricArt({ active }) {
   return (
     <motion.div
       animate={active === null ? "idle" : active}
-      className="relative size-full overflow-hidden border-2 border-[#171321] bg-[#F8F5FC] shadow-[8px_8px_0_#171321] [background-image:linear-gradient(rgba(23,19,33,0.12)_1px,transparent_1px),linear-gradient(90deg,rgba(23,19,33,0.12)_1px,transparent_1px)] [background-size:28px_28px]"
+      className="relative size-full overflow-hidden border-2 border-[#171321] bg-[#F8F5FC] shadow-[8px_8px_0_#171321] bg-[linear-gradient(rgba(23,19,33,0.12)_1px,transparent_1px),linear-gradient(90deg,rgba(23,19,33,0.12)_1px,transparent_1px)] bg-size-[28px_28px]"
     >
       <motion.div
         variants={circleVariants}
@@ -158,7 +158,7 @@ function RoleBlock({ role, onSelect, onActive }) {
         onBlur={function () {
           onActive(false);
         }}
-        className="group relative flex min-h-[150px] w-full flex-1 overflow-hidden border-t-2 border-[#F8F5FC]/25 text-left text-[#F8F5FC] outline-none"
+        className="group relative flex min-h-37.5 w-full flex-1 overflow-hidden border-t-2 border-[#F8F5FC]/25 text-left text-[#F8F5FC] outline-none"
       >
         <span
           aria-hidden="true"
@@ -172,14 +172,14 @@ function RoleBlock({ role, onSelect, onActive }) {
 
         <span className="relative grid w-full grid-cols-[auto_1fr] items-center gap-5 px-6 py-5 sm:px-8">
           <span
-            className={`text-[length:20vw] leading-none font-black tracking-[-0.06em] text-transparent transition-colors duration-300 [-webkit-text-stroke:2px_#F8F5FC] sm:text-[length:12vw] lg:text-[length:min(7.5vw,15dvh)] ${role.numberHover}`}
+            className={`text-[20vw] leading-none font-black tracking-[-0.06em] text-transparent transition-colors duration-300 [-webkit-text-stroke:2px_#F8F5FC] sm:text-[12vw] lg:text-[min(7.5vw,15dvh)] ${role.numberHover}`}
           >
             {role.number}
           </span>
 
           <span className="block">
             <span
-              className={`block text-[length:8vw] leading-none font-black tracking-tight transition-all duration-300 group-hover:translate-x-2 sm:text-[length:5vw] lg:text-[length:min(2.6vw,5.2dvh)] ${role.textHover}`}
+              className={`block text-[8vw] leading-none font-black tracking-tight transition-all duration-300 group-hover:translate-x-2 sm:text-[5vw] lg:text-[min(2.6vw,5.2dvh)] ${role.textHover}`}
             >
               {role.label}
             </span>
@@ -195,7 +195,7 @@ function RoleBlock({ role, onSelect, onActive }) {
             >
               <span className="relative">
                 {role.cta}
-                <span className="absolute -bottom-1 left-0 h-[2px] w-full origin-left scale-x-[0.25] bg-current transition-transform duration-300 group-hover:scale-x-100 group-focus-visible:scale-x-100" />
+                <span className="absolute -bottom-1 left-0 h-0.5 w-full origin-left scale-x-[0.25] bg-current transition-transform duration-300 group-hover:scale-x-100 group-focus-visible:scale-x-100" />
               </span>
               <ArrowRight className="size-4 transition-transform duration-300 group-hover:translate-x-1.5" />
             </span>
@@ -262,11 +262,11 @@ export default function WelcomePage({ onAdminSelect, onMemberSelect }) {
               </span>
             </motion.div>
 
-            <h1 className="mt-4 text-[17vw] leading-[0.85] font-black tracking-[-0.07em] sm:text-[length:13vw] lg:mt-6 lg:text-[length:min(10vw,16dvh)]">
+            <h1 className="mt-4 text-[17vw] leading-[0.85] font-black tracking-[-0.07em] sm:text-[13vw] lg:mt-6 lg:text-[min(10vw,16dvh)]">
               <RevealLine>TASKFLOW</RevealLine>
             </h1>
 
-            <h2 className="mt-4 text-[9vw] leading-[0.95] font-bold tracking-tight uppercase sm:text-[length:6vw] lg:mt-6 lg:text-[length:min(4.2vw,7dvh)]">
+            <h2 className="mt-4 text-[9vw] leading-[0.95] font-bold tracking-tight uppercase sm:text-[6vw] lg:mt-6 lg:text-[min(4.2vw,7dvh)]">
               <RevealLine delay={0.1}>Make work</RevealLine>
               <RevealLine delay={0.2}>
                 Move{" "}
@@ -309,7 +309,7 @@ export default function WelcomePage({ onAdminSelect, onMemberSelect }) {
               delay: 0.3,
               ease: [0.2, 0.7, 0.2, 1],
             }}
-            className="relative mb-2 hidden aspect-[4/3] w-full max-w-sm sm:block lg:absolute lg:right-8 lg:bottom-8 lg:mb-0 lg:aspect-square lg:w-[min(30vw,36dvh)] lg:max-w-none"
+            className="relative mb-2 hidden aspect-4/3 w-full max-w-sm sm:block lg:absolute lg:right-8 lg:bottom-8 lg:mb-0 lg:aspect-square lg:w-[min(30vw,36dvh)] lg:max-w-none"
           >
             <GeometricArt active={active} />
           </motion.div>

@@ -124,7 +124,7 @@ const title = pathname.startsWith("/projects/")
         <ThemeToggle />
 
         <div className="flex items-center gap-3">
-          <div className="grid size-9 shrink-0 place-items-center rounded-full bg-gradient-to-br from-fuchsia-500 to-pink-500 text-[13px] text-white">
+          <div className="grid size-9 shrink-0 place-items-center rounded-full bg-linear-to-br from-fuchsia-500 to-pink-500 text-[13px] text-white">
             {initials}
           </div>
 

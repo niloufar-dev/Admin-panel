@@ -39,7 +39,7 @@ export default function ProfileCard() {
   const [open, setOpen] = useState(false);
 
   return (
-    <div className="fixed bottom-11 right-6 z-[70]">
+    <div className="fixed bottom-13 right-6 z-70">
       <motion.button
         layout
         onClick={() => setOpen(!open)}
@@ -49,7 +49,7 @@ export default function ProfileCard() {
         aria-expanded={open}
         aria-label="Meet the creator"
       >
-        <div className="relative md:h-20 md:w-20 h-12 w-12 shrink-0 rounded-full p-[3px]">
+        <div className="relative md:h-20 md:w-20 h-12 w-12 shrink-0 rounded-full p-0.75">
         
           <div
             className="absolute inset-0 rounded-full animate-spin"
