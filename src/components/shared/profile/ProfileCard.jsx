@@ -64,7 +64,7 @@ export default function ProfileCard() {
           
           <div className="relative h-full w-full overflow-hidden rounded-full border-2 border-[#171321]">
             <Image
-              src="/n.PNG"
+              src="/prof.png"
               alt="Niloufar"
               fill
               sizes="80px"
@@ -100,7 +100,7 @@ export default function ProfileCard() {
             <div className="flex items-center gap-3">
               <div className="relative h-18 w-18 overflow-hidden rounded-full border-2 border-pink-400">
                 <Image
-                  src="/n.PNG"
+                  src="/prof.png"
                   alt="Niloufar"
                   fill
                   sizes="126px"
